@@ -12,7 +12,7 @@
 
 ## 日期数学
 
-多数接受格式化日期值的参数——比如在[范围查询](/query_dsl/term-level_queries/range)中的 `gt` 和 `lt`，或者[日期范围聚合](/aggregations/bucket_aggregations/date_range)中的 `from` 和 `to`——都能理解日期数学。
+多数接受格式化日期值的参数——比如在[范围查询](/query_dsl/term_level_queries/range)中的 `gt` 和 `lt`，或者[日期范围聚合](/aggregations/bucket_aggregations/date_range)中的 `from` 和 `to`——都能理解日期数学。
 
 表达式以锚点日期开始，可以是 `now`（现在），或者以 `||` 结尾的日期字符串。锚点日期后面可以跟一个或多个数学表达式：
 
@@ -283,7 +283,7 @@ REST 参数（当使用 HTTP，映射到 HTTP URL 参数）遵循下划线大小
 
 ## 距离单位
 
-当需要指定距离时，比如在 [Geo-距离](/query_dsl/geo_queries/geo-distance)中的 `distance` 参数，如果没有指定，默认单位为米。距离可以被指定为其他单位，比如 `1km` 或 `2mi`（2 英里）。
+当需要指定距离时，比如在 [Geo-距离](/query_dsl/geo_queries/geo_distance)中的 `distance` 参数，如果没有指定，默认单位为米。距离可以被指定为其他单位，比如 `1km` 或 `2mi`（2 英里）。
 
 单位的完整列表如下：
 

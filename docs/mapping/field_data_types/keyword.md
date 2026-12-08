@@ -6,7 +6,7 @@
 - [`constant_keyword`](#constant-keyword-字段类型)，用于始终包含相同值的关键字字段。
 - [`wildcard`](#wildcard-字段类型)，用于非结构化的机器生成内容。`wildcard` 类型针对具有较大值或高基数的字段进行了优化。
 
-关键字字段通常用于[排序](/search/search_your_data/sort_search_results)、[聚合](/aggregations/aggregations)和[词条级查询](/query_dsl/term_level_queries/term_level_queries)，例如 [`term`](/query_dsl/term_level_queries/term)。
+关键字字段通常用于[排序](/search/search_your_data/sort_search_results)、[聚合](/aggregations/aggregations)和[词条级查询](/query_dsl/term_level_queries/)，例如 [`term`](/query_dsl/term_level_queries/term)。
 
 避免将关键字字段用于全文搜索。请改用 [`text`](/mapping/field_data_types/text) 字段类型。
 
@@ -29,7 +29,7 @@ PUT my-index-000001
 
 ### 映射数值标识符
 
-并非所有数值数据都应该映射为 [numeric](/mapping/field_data_types/numeric) 字段数据类型。Elasticsearch 针对 [`range`](/query_dsl/term_level_queries/range) 查询优化了 `integer` 或 `long` 等数值字段。不过，[`keyword`](/mapping/field_data_types/keyword) 字段更适合 [`term`](/query_dsl/term_level_queries/term) 和其他[词条级](/query_dsl/term_level_queries/term_level_queries)查询。
+并非所有数值数据都应该映射为 [numeric](/mapping/field_data_types/numeric) 字段数据类型。Elasticsearch 针对 [`range`](/query_dsl/term_level_queries/range) 查询优化了 `integer` 或 `long` 等数值字段。不过，[`keyword`](/mapping/field_data_types/keyword) 字段更适合 [`term`](/query_dsl/term_level_queries/term) 和其他[词条级](/query_dsl/term_level_queries/)查询。
 
 诸如 ISBN 或产品 ID 之类的标识符很少用于 `range` 查询，但经常通过词条级查询来检索。
 
@@ -73,7 +73,7 @@ PUT my-index-000001
 - [`normalizer`](/mapping/mapping_parameters/normalizer)
   （可选，字符串）如何在索引之前对关键字进行预处理。默认为 `null`，表示关键字保持原样。
 - `split_queries_on_whitespace`
-  （可选，Boolean）[全文查询](/query_dsl/full_text_queries/full_text_queries)在为此字段构建查询时是否应按空白符拆分输入。接受 `true` 或 `false`（默认）。
+  （可选，Boolean）[全文查询](/query_dsl/full_text_queries/)在为此字段构建查询时是否应按空白符拆分输入。接受 `true` 或 `false`（默认）。
 - `time_series_dimension`
   （可选，Boolean）将字段标记为[时序维度](/data_management/data_tiers#时序维度)。默认为 `false`。
 
@@ -256,12 +256,12 @@ POST logs-debug/_doc
 在以下情况下使用 `text` 字段类型：
 
 - 内容是人类可读的，例如电子邮件正文或产品描述。
-- 你计划使用[全文查询](/query_dsl/full_text_queries/full_text_queries)搜索单个单词或短语，例如 `the brown fox jumped`。Elasticsearch 会[分析](/text_analysis/text_analysis) `text` 字段，以便为这些查询返回最相关的结果。
+- 你计划使用[全文查询](/query_dsl/full_text_queries/)搜索单个单词或短语，例如 `the brown fox jumped`。Elasticsearch 会[分析](/text_analysis/text_analysis) `text` 字段，以便为这些查询返回最相关的结果。
 
 在以下情况下使用 keyword 类型族字段类型：
 
 - 内容是机器生成的，例如日志消息或 HTTP 请求信息。
-- 你计划使用[词条级查询](/query_dsl/term_level_queries/term_level_queries)搜索完整的精确值（例如 `org.foo.bar`）或部分字符序列（例如 `org.foo.*`）。
+- 你计划使用[词条级查询](/query_dsl/term_level_queries/)搜索完整的精确值（例如 `org.foo.bar`）或部分字符序列（例如 `org.foo.*`）。
 
 ### 选择 keyword 类型族字段类型
 
@@ -274,7 +274,7 @@ POST logs-debug/_doc
 
 ### 从 text 字段切换到关键字字段
 
-如果你之前使用 `text` 字段索引非结构化的机器生成内容，可以[重新索引以更新映射](/mapping/explicit_mapping#更新字段的映射)为 `keyword` 或 `wildcard` 字段。我们还建议你更新应用程序或工作流，将该字段上基于单词的[全文查询](/query_dsl/full_text_queries/full_text_queries)替换为等效的[词条级查询](/query_dsl/term_level_queries/term_level_queries)。
+如果你之前使用 `text` 字段索引非结构化的机器生成内容，可以[重新索引以更新映射](/mapping/explicit_mapping#更新字段的映射)为 `keyword` 或 `wildcard` 字段。我们还建议你更新应用程序或工作流，将该字段上基于单词的[全文查询](/query_dsl/full_text_queries/)替换为等效的[词条级查询](/query_dsl/term_level_queries/)。
 
 在内部，`wildcard` 字段使用 ngram 对整个字段值进行索引，并存储完整字符串。索引用作粗略过滤器，以减少随后通过取回并检查完整值来核对的值的数量。此字段特别适合对日志行运行类 grep 查询。存储成本通常低于 `keyword` 字段，但对完整词元的精确匹配搜索速度较慢。如果字段值共享很多前缀（例如同一网站的 URL），`wildcard` 字段的存储成本可能会高于等效的 `keyword` 字段。
 

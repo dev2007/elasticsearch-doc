@@ -4,7 +4,7 @@
 
 与 `pattern` 分词器不同，此分词器**不支持在模式匹配处拆分输入**。要使用相同的受限正则表达式子集在模式匹配处拆分，请参阅 `simple_pattern_split` 分词器。
 
-此分词器使用 **Lucene 正则表达式**。有关支持的功能和语法的说明，参阅[正则表达式语法](https://www.elastic.co/guide/en/elasticsearch/reference/8.18/regexp-syntax.html)。
+此分词器使用 **Lucene 正则表达式**。有关支持的功能和语法的说明，参阅[正则表达式语法](/query_dsl/regular_expression_syntax)。
 
 ::::note 提示
 默认模式为空字符串，这不会产出任何词项。此分词器应**始终配置为非默认模式**。

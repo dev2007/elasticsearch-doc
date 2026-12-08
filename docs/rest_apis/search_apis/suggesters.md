@@ -680,7 +680,7 @@ POST music/_search?pretty
 
 |||
 |--|--|
-|`flags`|可能的标志有 `ALL`（默认）、`ANYSTRING`、`COMPLEMENT`、`EMPTY`、`INTERSECTION`、`INTERVAL` 或 `NONE`。参阅[正则表达式语法](/query_dsl/term-level_queries/regexp)了解其含义|
+|`flags`|可能的标志有 `ALL`（默认）、`ANYSTRING`、`COMPLEMENT`、`EMPTY`、`INTERSECTION`、`INTERVAL` 或 `NONE`。参阅[正则表达式语法](/query_dsl/term_level_queries/regexp)了解其含义|
 |`max_determinized_states`|正则表达式是危险的，因为它很容易意外地创建一个看起来无害的表达式，它需要大量内部确定的自动机状态（以及相应的 RAM 和 CPU）供 Lucene 执行。Lucene 使用 `max_determinized_states` 设置（默认值为 10000）防止这些情况发生。可以提高此限制，以允许执行更复杂的正则表达式。|
 
 ## 上下文建议器

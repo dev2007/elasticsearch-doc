@@ -63,7 +63,7 @@ PUT my-index-000001
 
 ### 映射数值标识符
 
-并非所有数值数据都应该映射为数值字段数据类型。Elasticsearch 针对[范围查询](/query_dsl/term_level_queries/range)优化了 `integer` 或 `long` 等数值字段。不过，[keyword](/mapping/field_data_types/keyword) 字段更适合 [term](/query_dsl/term_level_queries/term) 和其他[词条级查询](/query_dsl/term_level_queries/term_level_queries)。
+并非所有数值数据都应该映射为数值字段数据类型。Elasticsearch 针对[范围查询](/query_dsl/term_level_queries/range)优化了 `integer` 或 `long` 等数值字段。不过，[keyword](/mapping/field_data_types/keyword) 字段更适合 [term](/query_dsl/term_level_queries/term) 和其他[词条级查询](/query_dsl/term_level_queries/)。
 
 诸如 ISBN 或产品 ID 之类的标识符很少用于范围查询，但经常通过词条级查询来检索。
 

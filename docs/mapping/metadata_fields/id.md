@@ -1,6 +1,6 @@
 # _id 字段
 
-每个文档都有一个唯一标识它的 `_id`，该 ID 会被索引，以便可以通过 GET API 或 [ids 查询](/query_dsl/specialized_queries/ids)查找文档。`_id` 可以在索引时指定，也可以由 Elasticsearch 生成唯一的 `_id`。此字段不能在映射中配置。
+每个文档都有一个唯一标识它的 `_id`，该 ID 会被索引，以便可以通过 GET API 或 [ids 查询](/query_dsl/term_level_queries/ids)查找文档。`_id` 可以在索引时指定，也可以由 Elasticsearch 生成唯一的 `_id`。此字段不能在映射中配置。
 
 `_id` 字段的值可以在 `term`、`terms`、`match` 和 `query_string` 等查询中访问。
 

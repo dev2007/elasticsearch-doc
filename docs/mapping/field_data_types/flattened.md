@@ -215,7 +215,7 @@ POST /my-index-000001/_bulk?refresh
 - [`similarity`](/mapping/mapping_parameters/similarity)
   （可选，字符串）应使用哪种评分算法或相似性。默认为 `BM25`。
 - `split_queries_on_whitespace`
-  （可选，Boolean）[全文查询](/query_dsl/full_text_queries/full_text_queries)在为此字段构建查询时是否应按空白符拆分输入。接受 `true` 或 `false`（默认）。
+  （可选，Boolean）[全文查询](/query_dsl/full_text_queries/)在为此字段构建查询时是否应按空白符拆分输入。接受 `true` 或 `false`（默认）。
 - `time_series_dimensions`
   （可选，字符串数组）扁平化对象内部的字段列表，其中每个字段都是时序的一个维度。每个字段使用相对于根字段的路径指定，不包含根字段名称。
 

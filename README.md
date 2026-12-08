@@ -557,345 +557,355 @@ npm run docs:dev
     - :heavy_check_mark: Match boolean prefix 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/match_bool_prefix.html)
     - :heavy_check_mark: Match phrase 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/match_phrase.html)
     - :heavy_check_mark: Match phrase prefix 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/match_phrase_prefix.html)
-    - Multi-match
-    - Common Terms Query
-    - Query string
-    - Simple query string
-  - Geo queries
-    - Geo-bounding box
-    - Geo-distance
-    - Geo-polygon
-    - Geo-shape
-    - Shape
-  - Joining queries
-    - Nested
-    - Has child
-    - Has parent
-    - Parent ID
-  - Match all
-  - Span queries
-    - Span containing
-    - Span field masking
-    - Span first
-    - Span multi-term
-    - Span near
-    - Span not
-    - Span or
-    - Span term
-    - Span within
-  - Specialized queries
-    - Distance feature
-    - More like this
-    - Percolate
-    - Rank feature
-    - Script
-    - Script score
-    - Wrapper
-    - Pinned Query
+    - :heavy_check_mark: Multi-match 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/multi_match.html)
+    - :heavy_check_mark: Combined fields 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/combined_fields.html)
+    - :heavy_check_mark: Query string 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/query_string.html)
+    - :heavy_check_mark: Simple query string 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/simple_query_string.html)
+    - ~~Common Terms Query~~（8.18 官方已移除该查询，由 Combined fields 取代）
+  - :heavy_check_mark: 地理查询
+    - :heavy_check_mark: Geo-bounding box 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/geo_queries/geo_bounding_box.html)
+    - :heavy_check_mark: Geo-distance 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/geo_queries/geo_distance.html)
+    - :heavy_check_mark: Geo-polygon 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/geo_queries/geo_polygon.html)
+    - :heavy_check_mark: Geoshape 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/geo_queries/geo_shape.html)
+    - :heavy_check_mark: Shape 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/geo_queries/shape.html)
+  - :heavy_check_mark: 连接查询
+    - :heavy_check_mark: Nested 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/joining_queries/nested.html)
+    - :heavy_check_mark: Has child 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/joining_queries/has_child.html)
+    - :heavy_check_mark: Has parent 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/joining_queries/has_parent.html)
+    - :heavy_check_mark: Parent ID 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/joining_queries/parent_id.html)
+  - :heavy_check_mark: Match all 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/match_all.html)
+  - :heavy_check_mark: Span 查询
+    - :heavy_check_mark: Span containing 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/containing.html)
+    - :heavy_check_mark: Span field masking 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/field_masking.html)
+    - :heavy_check_mark: Span first 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/first.html)
+    - :heavy_check_mark: Span multi-term 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/multi_term.html)
+    - :heavy_check_mark: Span near 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/near.html)
+    - :heavy_check_mark: Span not 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/not.html)
+    - :heavy_check_mark: Span or 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/or.html)
+    - :heavy_check_mark: Span term 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/term.html)
+    - :heavy_check_mark: Span within 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/span_queries/within.html)
+  - 专用查询
+    - :heavy_check_mark: Distance feature 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/distance_feature.html)
+    - :heavy_check_mark: More like this 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/more_like_this.html)
+    - :heavy_check_mark: Percolate 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/percolate.html)
+    - :heavy_check_mark: Rank feature 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/rank_feature.html)
+    - :heavy_check_mark: Script 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/script.html)
+    - :heavy_check_mark: Script score 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/script_score.html)
+    - :heavy_check_mark: Wrapper 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/wrapper.html)
+    - :heavy_check_mark: Pinned 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/pinned.html)
+    - :heavy_check_mark: Semantic 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/semantic.html)
+    - :heavy_check_mark: Sparse vector 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/sparse_vector.html)
   - Term-level queries
-    - Exists
-    - Fuzzy
-    - IDs
-    - Prefix
-    - Range
-    - Regexp
-    - Term
-    - Terms
-    - Terms set
-    - Type Query
-    - Wildcard
-  - minimum_should_match parameter
-  - rewrite parameter
-  - Regular expression syntax
+    - :heavy_check_mark: Exists 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/exists.html)
+    - :heavy_check_mark: Fuzzy 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/fuzzy.html)
+    - :heavy_check_mark: IDs 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/ids.html)
+    - :heavy_check_mark: Prefix 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/prefix.html)
+    - :heavy_check_mark: Range 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/range.html)
+    - :heavy_check_mark: Regexp 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/regexp.html)
+    - :heavy_check_mark: Term 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/term.html)
+    - :heavy_check_mark: Terms 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/terms.html)
+    - :heavy_check_mark: Terms set 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/terms_set.html)
+    - ~~Type Query~~（8.18 官方已移除）
+    - :heavy_check_mark: Wildcard 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/wildcard.html)
+  - :heavy_check_mark: minimum_should_match 参数 [:link:](https://elasticsearch.bookhub.tech/query_dsl/minimum_should_match.html)
+  - :heavy_check_mark: rewrite 参数 [:link:](https://elasticsearch.bookhub.tech/query_dsl/rewrite.html)
+  - :heavy_check_mark: 正则表达式语法 [:link:](https://elasticsearch.bookhub.tech/query_dsl/regular_expression_syntax.html)
 - Aggregations
-  - Bucket aggregations
-    - Adjacency matrix
-    - Auto-interval date histogram
-    - Children
-    - Composite
-    - Date histogram
-    - Date range
-    - Diversified sampler
-    - Filter
-    - Filters
-    - Geo-distance
-    - Geohash grid
-    - Geotile grid
-    - Global
-    - Histogram
-    - IP range
-    - Missing
-    - Nested
-    - Parent
-    - Range
-    - Rare terms
-    - Reverse nested
-    - Sampler
-    - Significant terms
-    - Significant text
-    - Terms
-    - Variable width histogram
-    - Subtleties of bucketing range fields
-  - Metrics aggregations
-    - Avg
-    - Boxplot
-    - Cardinality
-    - Extended stats
-    - Geo-bounds
-    - Geo-centroid
-    - Geo-Line
-    - Matrix stats
-    - Max
-    - Median absolute deviation
-    - Min
-    - Percentile ranks
-    - Percentiles
-    - Rate
-    - Scripted metric
-    - Stats
-    - String stats
-    - Sum
-    - T-test
-    - Top hits
-    - Top metrics
-    - Value count
-    - Weighted avg
-  - Pipeline aggregations
-    - Avg bucket
-    - Bucket script
-    - Bucket selector
-    - Bucket sort
-    - Cumulative cardinality
-    - Cumulative sum
-    - Derivative
-    - Extended stats bucket
-    - Inference bucket
-    - Max bucket
-    - Min bucket
-    - Moving average
-    - Moving function
-    - Moving percentiles
-    - Normalize
-    - Percentiles bucket
-    - Serial differencing
-    - Stats bucket
-    - Sum bucket
-- EQL
-  - Syntax reference
-  - Function reference
-  - Pipe reference
-  - Example: Detect threats with EQL
-- SQL access
-  - Overview
-  - Getting Started with SQL
-  - Conventions and Terminology
-    - Mapping concepts across SQL and Elasticsearch
-  - Security
-  - SQL REST API
-    - Overview
-    - Response Data Formats
-    - Paginating through a large response
-    - Filtering using Elasticsearch Query DSL
-    - Columnar results
-    - Passing parameters to a query
-    - Supported REST parameters
-  - SQL Translate API
-  - SQL CLI
-  - SQL JDBC
-    - API usage
-  - SQL ODBC
-    - Driver installation
-    - Configuration
-  - SQL Client Applications
-    - DBeaver
-    - DbVisualizer
-    - Microsoft Excel
-    - Microsoft Power BI Desktop
-    - Microsoft PowerShell
-    - MicroStrategy Desktop
-    - Qlik Sense Desktop
-    - SQuirreL SQL
-    - SQL Workbench/J
-    - Tableau Desktop
-  - SQL Language
-    - Lexical Structure
-    - SQL Commands
-    - DESCRIBE TABLE
-    - SELECT
-    - SHOW COLUMNS
-    - SHOW FUNCTIONS
-    - SHOW TABLES
-    - Data Types
-    - Index patterns
-    - Frozen Indices
-  - Functions and Operators
-    - Comparison Operators
-    - Logical Operators
-    - Math Operators
-    - Cast Operators
-    - LIKE and RLIKE Operators
-    - Aggregate Functions
-    - Grouping Functions
-    - Date/Time and Interval Functions and Operators
-    - Full-Text Search Functions
-    - Mathematical Functions
-    - String Functions
-    - Type Conversion Functions
-    - Geo Functions
-    - Conditional Functions And Expressions
-    - System Functions
-  - Reserved keywords
-  - SQL Limitations
-- Scripting
-  - How to use scripts
-    - Scripts and search speed
-  - Accessing document fields and special variables
-  - Scripting and security
-  - Painless scripting language
-  - Lucene expressions language
-  - Advanced scripts using script engines
-- Data management
-  - Data tiers
+  - :heavy_check_mark: 桶聚合
+    - :heavy_check_mark: 邻接矩阵聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/adjacency_matrix.html)
+    - :heavy_check_mark: 自动间隔日期直方图聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/auto_date_histogram.html)
+    - :heavy_check_mark: 子文档聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/children.html)
+    - :heavy_check_mark: 文本分类聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/categorize_text.html)
+    - :heavy_check_mark: 复合聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/composite.html)
+    - :heavy_check_mark: 日期直方图聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/date_histogram.html)
+    - :heavy_check_mark: 日期范围聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/date_range.html)
+    - :heavy_check_mark: 多样化采样器聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/diversified_sampler.html)
+    - :heavy_check_mark: 过滤器聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/filter.html)
+    - :heavy_check_mark: 多过滤器聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/filters.html)
+    - :heavy_check_mark: 地理距离聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/geo_distance.html)
+    - :heavy_check_mark: 地理哈希网格聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/geohash_grid.html)
+    - :heavy_check_mark: 地理六边形网格聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/geohex_grid.html)
+    - :heavy_check_mark: 地理瓦片网格聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/geotile_grid.html)
+    - :heavy_check_mark: 全局聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/global.html)
+    - :heavy_check_mark: 直方图聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/histogram.html)
+    - :heavy_check_mark: IP 范围聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/ip_range.html)
+    - :heavy_check_mark: 缺失值聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/missing.html)
+    - :heavy_check_mark: 多词条聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/multi_terms.html)
+    - :heavy_check_mark: 嵌套聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/nested.html)
+    - :heavy_check_mark: 父文档聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/parent.html)
+    - :heavy_check_mark: 范围聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/range.html)
+    - :heavy_check_mark: 稀有词条聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/rare_terms.html)
+    - :heavy_check_mark: 反向嵌套聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/reverse_nested.html)
+    - :heavy_check_mark: 采样器聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/sampler.html)
+    - :heavy_check_mark: 显著词条聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/significant_terms.html)
+    - :heavy_check_mark: 显著文本聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/significant_text.html)
+    - :heavy_check_mark: 词条聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/terms.html)
+    - :heavy_check_mark: 时间序列聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/time_series.html)
+    - :heavy_check_mark: 可变宽度直方图聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/variable_width_histogram.html)
+    - :heavy_check_mark: range 字段分桶的细节 [:link:](https://elasticsearch.bookhub.tech/aggregations/bucket_aggregations/range_field_subtleties.html)
+  - :heavy_check_mark: 指标聚合
+    - :heavy_check_mark: 平均值聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/avg.html)
+    - :heavy_check_mark: 箱线图聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/boxplot.html)
+    - :heavy_check_mark: 基数聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/cardinality.html)
+    - :heavy_check_mark: 扩展统计聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/extended_stats.html)
+    - :heavy_check_mark: 地理边界聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/geo_bounds.html)
+    - :heavy_check_mark: 地理质心聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/geo_centroid.html)
+    - :heavy_check_mark: 地理线聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/geo_line.html)
+    - :heavy_check_mark: 矩阵统计聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/matrix_stats.html)
+    - :heavy_check_mark: 最大值聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/max.html)
+    - :heavy_check_mark: 中位绝对偏差聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/median_absolute_deviation.html)
+    - :heavy_check_mark: 最小值聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/min.html)
+    - :heavy_check_mark: 百分位排名聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/percentile_ranks.html)
+    - :heavy_check_mark: 百分位聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/percentiles.html)
+    - :heavy_check_mark: 速率聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/rate.html)
+    - :heavy_check_mark: 脚本指标聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/scripted_metric.html)
+    - :heavy_check_mark: 统计聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/stats.html)
+    - :heavy_check_mark: 字符串统计聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/string_stats.html)
+    - :heavy_check_mark: 求和聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/sum.html)
+    - :heavy_check_mark: t 检验聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/t_test.html)
+    - :heavy_check_mark: 顶部命中聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/top_hits.html)
+    - :heavy_check_mark: 顶部指标聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/top_metrics.html)
+    - :heavy_check_mark: 值计数聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/value_count.html)
+    - :heavy_check_mark: 加权平均值聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/metrics_aggregations/weighted_avg.html)
+  - :heavy_check_mark: 管道聚合
+    - :heavy_check_mark: 平均桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/avg_bucket.html)
+    - :heavy_check_mark: 桶脚本聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/bucket_script.html)
+    - :heavy_check_mark: 桶选择器聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/bucket_selector.html)
+    - :heavy_check_mark: 桶排序聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/bucket_sort.html)
+    - :heavy_check_mark: 累积基数聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/cumulative_cardinality.html)
+    - :heavy_check_mark: 累积和聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/cumulative_sum.html)
+    - :heavy_check_mark: 导数聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/derivative.html)
+    - :heavy_check_mark: 扩展统计桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/extended_stats_bucket.html)
+    - :heavy_check_mark: 推理桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/inference_bucket.html)
+    - :heavy_check_mark: 最大桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/max_bucket.html)
+    - :heavy_check_mark: 最小桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/min_bucket.html)
+    - ~~Moving average~~（8.18 官方已移除该聚合，由 Moving function 取代）
+    - :heavy_check_mark: 移动函数聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/moving_function.html)
+    - :heavy_check_mark: 移动百分位聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/moving_percentiles.html)
+    - :heavy_check_mark: 归一化聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/normalize.html)
+    - :heavy_check_mark: 百分位桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/percentiles_bucket.html)
+    - :heavy_check_mark: 序列差分聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/serial_differencing.html)
+    - :heavy_check_mark: 统计桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/stats_bucket.html)
+    - :heavy_check_mark: 求和桶聚合 [:link:](https://elasticsearch.bookhub.tech/aggregations/pipeline_aggregations/sum_bucket.html)
+- :heavy_check_mark: EQL [:link:](https://elasticsearch.bookhub.tech/eql/eql.html)
+  - :heavy_check_mark: EQL 语法参考 [:link:](https://elasticsearch.bookhub.tech/eql/eql_syntax.html)
+  - :heavy_check_mark: EQL 函数参考 [:link:](https://elasticsearch.bookhub.tech/eql/eql_functions.html)
+  - :heavy_check_mark: EQL 管道参考 [:link:](https://elasticsearch.bookhub.tech/eql/eql_pipe.html)
+  - :heavy_check_mark: 示例：使用 EQL 检测威胁 [:link:](https://elasticsearch.bookhub.tech/eql/eql_threat_detection.html)
+- :heavy_check_mark: SQL access [:link:](https://elasticsearch.bookhub.tech/sql_access/sql.html)
+  - :heavy_check_mark: SQL 概览 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_overview.html)
+  - :heavy_check_mark: SQL 入门 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_getting_started.html)
+  - :heavy_check_mark: 约定与术语 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_concepts.html)
+    - :heavy_check_mark: SQL 与 Elasticsearch 的概念映射 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_mapping_concepts.html)
+  - :heavy_check_mark: 安全 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_security.html)
+  - :heavy_check_mark: SQL REST API [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest.html)
+    - :heavy_check_mark: 概览 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest_overview.html)
+    - :heavy_check_mark: 响应数据格式 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest_format.html)
+    - :heavy_check_mark: 对大型响应分页 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_pagination.html)
+    - :heavy_check_mark: 使用 Elasticsearch Query DSL 过滤 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest_filtering.html)
+    - :heavy_check_mark: 列式结果 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest_columnar.html)
+    - :heavy_check_mark: 向查询传递参数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_rest_params.html)
+    - :heavy_check_mark: 使用运行时字段 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_runtime_fields.html)
+    - :heavy_check_mark: 运行异步 SQL 搜索 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_async.html)
+  - :heavy_check_mark: SQL Translate API [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_translate.html)
+  - :heavy_check_mark: SQL CLI [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_cli.html)
+  - :heavy_check_mark: SQL JDBC [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_jdbc.html)
+    - :heavy_check_mark: API 使用 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_jdbc_api_usage.html)
+  - :heavy_check_mark: SQL ODBC [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_odbc.html)
+    - :heavy_check_mark: 驱动安装 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_odbc_installation.html)
+    - :heavy_check_mark: 配置 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_odbc_setup.html)
+  - :heavy_check_mark: SQL 客户端应用 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps.html)
+    - :heavy_check_mark: DBeaver [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_dbeaver.html)
+    - :heavy_check_mark: DbVisualizer [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_dbvis.html)
+    - :heavy_check_mark: Microsoft Excel [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_excel.html)
+    - :heavy_check_mark: Microsoft Power BI Desktop [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_powerbi.html)
+    - :heavy_check_mark: Microsoft PowerShell [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_ps1.html)
+    - :heavy_check_mark: MicroStrategy Desktop [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_microstrat.html)
+    - :heavy_check_mark: Qlik Sense Desktop [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_qlik.html)
+    - :heavy_check_mark: SQuirreL SQL [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_squirrel.html)
+    - :heavy_check_mark: SQL Workbench/J [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_workbench.html)
+    - :heavy_check_mark: Tableau Desktop [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_tableau_desktop.html)
+    - :heavy_check_mark: Tableau Server [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_client_apps_tableau_server.html)
+  - :heavy_check_mark: SQL 语言 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_spec.html)
+    - :heavy_check_mark: 词法结构 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_lexical_structure.html)
+    - :heavy_check_mark: SQL 命令 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_commands.html)
+      - :heavy_check_mark: DESCRIBE TABLE [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_describe_table.html)
+      - :heavy_check_mark: SELECT [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_select.html)
+      - :heavy_check_mark: SHOW CATALOGS [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_show_catalogs.html)
+      - :heavy_check_mark: SHOW COLUMNS [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_show_columns.html)
+      - :heavy_check_mark: SHOW FUNCTIONS [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_show_functions.html)
+      - :heavy_check_mark: SHOW TABLES [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_show_tables.html)
+    - :heavy_check_mark: 数据类型 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_data_types.html)
+    - :heavy_check_mark: 索引模式 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_index_patterns.html)
+    - :heavy_check_mark: 冻结索引 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_frozen_indices.html)
+  - :heavy_check_mark: 函数与操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions.html)
+    - :heavy_check_mark: 比较操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_operators.html)
+    - :heavy_check_mark: 逻辑操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_operators_logical.html)
+    - :heavy_check_mark: 数学操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_operators_math.html)
+    - :heavy_check_mark: 转换操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_operators_cast.html)
+    - :heavy_check_mark: LIKE 与 RLIKE 操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_like_rlike.html)
+    - :heavy_check_mark: 聚合函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_aggs.html)
+    - :heavy_check_mark: 分组函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_grouping.html)
+    - :heavy_check_mark: 日期/时间与间隔函数及操作符 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_datetime.html)
+    - :heavy_check_mark: 全文搜索函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_search.html)
+    - :heavy_check_mark: 数学函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_math.html)
+    - :heavy_check_mark: 字符串函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_string.html)
+    - :heavy_check_mark: 类型转换函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_type_conversion.html)
+    - :heavy_check_mark: 地理函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_geo.html)
+    - :heavy_check_mark: 条件函数与表达式 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_conditional.html)
+    - :heavy_check_mark: 系统函数 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_functions_system.html)
+  - :heavy_check_mark: 保留关键字 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_reserved_keywords.html)
+  - :heavy_check_mark: SQL 限制 [:link:](https://elasticsearch.bookhub.tech/sql_access/sql_limitations.html)
+- :heavy_check_mark: 脚本 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting.html)
+  - :heavy_check_mark: 如何编写脚本 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_using.html)
+    - :heavy_check_mark: 脚本、缓存与搜索速度 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_speed.html)
+  - :heavy_check_mark: 访问文档字段和特殊变量 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_fields.html)
+  - :heavy_check_mark: 脚本与安全 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_security.html)
+  - :heavy_check_mark: Painless 脚本语言 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_painless.html)
+  - :heavy_check_mark: Lucene expressions 语言 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_expression.html)
+  - :heavy_check_mark: 使用脚本引擎编写高级脚本 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_engine.html)
+- :heavy_check_mark: 数据管理 [:link:](https://elasticsearch.bookhub.tech/data_management/data_tiers.html)
+  - :heavy_check_mark: 数据层 [:link:](https://elasticsearch.bookhub.tech/data_management/data_tiers.html)
   - Index management
-- ILM: Manage the index lifecycle
-  - Overview
-  - Concepts
-    - Index lifecycle
-    - Rollover
-    - Policy updates
-  - Automate rollover
-  - Customize built-in ILM policies
-  - Index lifecycle actions
-    - Allocate
-    - Delete
-    - Force merge
-    - Freeze
-    - Migrate
-    - Read only
-    - Rollover
-    - Searchable snapshot
-    - Set priority
-    - Shrink
-    - Unfollow
-    - Wait for snapshot
-  - Configure a lifecycle policy
-  - Resolve lifecycle policy execution errors
-  - Start and stop index lifecycle management
-  - Manage existing indices
-  - Skip rollover
-  - Restore a managed data stream or index
-- Autoscaling
-  - Autoscaling deciders
-    - Reactive storage decider
-    - Proactive storage decider
-    - Machine learning decider
-    - Fixed decider
-- Monitor a cluster
-  - Overview
-  - How it works
-  - Monitoring in a production environment
-  - Collecting monitoring data with Metricbeat
-  - Collecting log data with Filebeat
-  - Configuring indices for monitoring
-  - Legacy collection methods
-    - Collectors
-    - Exporters
-    - Local exporters
-    - HTTP exporters
-    - Pausing data collection
-  - Troubleshooting
-- Frozen indices
-  - Best practices
-  - Searching a frozen index
-  - Monitoring frozen indices
+- :heavy_check_mark: ILM：管理索引生命周期 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm.html)
+  - :heavy_check_mark: ILM 概览 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_overview.html)
+  - :heavy_check_mark: ILM 概念 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_concepts.html)
+    - :heavy_check_mark: 索引生命周期 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_index_lifecycle.html)
+    - :heavy_check_mark: 滚动 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_rollover_concept.html)
+    - :heavy_check_mark: 策略更新 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_policy_updates.html)
+  - :heavy_check_mark: 自动滚动 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_automate_rollover.html)
+  - :heavy_check_mark: 自定义内置 ILM 策略 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_customize_builtin.html)
+  - :heavy_check_mark: 索引生命周期动作 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_actions.html)
+    - :heavy_check_mark: Allocate（分配）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_allocate.html)
+    - :heavy_check_mark: Delete（删除）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_delete.html)
+    - :heavy_check_mark: Force merge（强制合并）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_forcemerge.html)
+    - ~~Freeze~~（8.18 官方已移除该动作，frozen tier 取代）
+    - :heavy_check_mark: Migrate（迁移）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_migrate.html)
+    - :heavy_check_mark: Read only（只读）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_readonly.html)
+    - :heavy_check_mark: Rollover（滚动）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_rollover.html)
+    - :heavy_check_mark: Downsample（降采样）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_downsample.html)
+    - :heavy_check_mark: Searchable snapshot（可搜索快照）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_searchable_snapshot.html)
+    - :heavy_check_mark: Set priority（设置优先级）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_set_priority.html)
+    - :heavy_check_mark: Shrink（收缩）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_shrink.html)
+    - :heavy_check_mark: Unfollow（取消跟随）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_unfollow.html)
+    - :heavy_check_mark: Wait for snapshot（等待快照）[:link:](https://elasticsearch.bookhub.tech/data_management/ilm_wait_for_snapshot.html)
+  - :heavy_check_mark: 配置生命周期策略 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_configure_policy.html)
+  - :heavy_check_mark: 排查索引生命周期管理错误 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_troubleshooting.html)
+  - :heavy_check_mark: 启动和停止索引生命周期管理 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_start_stop.html)
+  - :heavy_check_mark: 管理现有索引 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_manage_existing.html)
+  - :heavy_check_mark: 跳过滚动 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_skip_rollover.html)
+  - :heavy_check_mark: 恢复受管数据流或索引 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_restore.html)
+- :heavy_check_mark: 自动扩缩容 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling.html)
+  - :heavy_check_mark: 自动扩缩容决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_deciders.html)
+    - :heavy_check_mark: 反应式存储决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_reactive_storage_decider.html)
+    - :heavy_check_mark: 主动式存储决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_proactive_storage_decider.html)
+    - :heavy_check_mark: 冻结分片决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_frozen_shards_decider.html)
+    - :heavy_check_mark: 冻结存储决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_frozen_storage_decider.html)
+    - :heavy_check_mark: 冻结存在决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_frozen_existence_decider.html)
+    - :heavy_check_mark: 机器学习决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_machine_learning_decider.html)
+    - :heavy_check_mark: 固定决策器 [:link:](https://elasticsearch.bookhub.tech/autoscaling/autoscaling_fixed_decider.html)
+- :heavy_check_mark: 监控集群 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring.html)
+  - :heavy_check_mark: 监控概览 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_overview.html)
+  - :heavy_check_mark: 监控工作原理 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_how_it_works.html)
+  - :heavy_check_mark: 生产环境中的监控 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_production.html)
+  - :heavy_check_mark: 使用 Elastic Agent 收集监控数据 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_elastic_agent.html)
+  - :heavy_check_mark: 使用 Metricbeat 收集监控数据 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_metricbeat.html)
+  - :heavy_check_mark: 使用 Filebeat 收集日志数据 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_filebeat.html)
+  - :heavy_check_mark: 配置用于监控的数据流/索引 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_config_indices.html)
+  - :heavy_check_mark: 旧版收集方法 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_legacy.html)
+    - ~~Collectors / Exporters / Local exporters / HTTP exporters / Pausing data collection~~（8.18 已合并入单一旧版收集页）
+  - :heavy_check_mark: 监控故障排查 [:link:](https://elasticsearch.bookhub.tech/monitoring/monitoring_troubleshooting.html)
+- ~~Frozen indices~~（8.18 整组为删除占位页，冻结索引已由 frozen tier + 可搜索快照取代；官方仅保留 Unfreeze index API 文档）
+  - ~~Best practices~~
+  - ~~Searching a frozen index~~
+  - ~~Monitoring frozen indices~~
 - Roll up or transform your data
-  - Rolling up historical data
-    - Overview
-    - API quick reference
-    - Getting started
-    - Understanding groups
-    - Rollup aggregation limitations
-    - Rollup search limitations
-  - Transforming data
-    - Overview
-    - Setup
-    - When to use transforms
-    - Transforms at scale
-    - How checkpoints work
-    - API quick reference
-    - Tutorial: Transforming the eCommerce sample data
-    - Examples
-    - Painless examples
-    - Troubleshooting
-    - Limitations
-- Set up a cluster for high availability
-  - Designing for resilience
-    - Resilience in small clusters
-    - Resilience in larger clusters
-  - Back up a cluster
-    - Back up the data
-    - Back up the cluster configuration
-    - Back up the security configuration
-    - Restore the security configuration
-    - Restore the data
-  - Cross-cluster replication
-    - Set up cross-cluster replication
-    - Manage cross-cluster replication
-    - Manage auto-follow patterns
-    - Upgrading clusters
-- Snapshot and restore
-  - Register repository
-  - Create a snapshot
-  - Restore a snapshot
-  - Monitor snapshot and restore
-  - Delete a snapshot
-  - SLM: Manage the snapshot lifecycle
-    - Tutorial: Automate backups with SLM
-    - Security and SLM
-    - Snapshot retention
-  - Searchable snapshots
-- Secure a cluster
-  - Overview
-  - Configuring security
-  - User authentication
-  - Configuring SAML single-sign-on on the Elastic Stack
-  - Configuring single sign-on to the Elastic Stack using OpenID Connect
-  - User authorization
-  - Enabling audit logging
-  - Encrypting communications
-  - Restricting connections with IP filtering
+  - :heavy_check_mark: 汇总历史数据（Rollup）[:link:](https://elasticsearch.bookhub.tech/rollup/rollup.html)（8.11 起弃用，建议迁移到降采样）
+    - :heavy_check_mark: Rollup 概览 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_overview.html)
+    - :heavy_check_mark: Rollup API 快速参考 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_api_quickref.html)
+    - :heavy_check_mark: Rollup 入门 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_getting_started.html)
+    - :heavy_check_mark: 理解分组 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_understanding_groups.html)
+    - :heavy_check_mark: Rollup 聚合限制 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_agg_limitations.html)
+    - :heavy_check_mark: Rollup 搜索限制 [:link:](https://elasticsearch.bookhub.tech/rollup/rollup_search_limitations.html)
+  - :heavy_check_mark: 转换数据（Transforming data）[:link:](https://elasticsearch.bookhub.tech/transform/transforms.html)
+    - :heavy_check_mark: 概览 [:link:](https://elasticsearch.bookhub.tech/transform/transform_overview.html)
+    - :heavy_check_mark: 设置 [:link:](https://elasticsearch.bookhub.tech/transform/transform_setup.html)
+    - :heavy_check_mark: 何时使用 transform [:link:](https://elasticsearch.bookhub.tech/transform/transform_usage.html)
+    - :heavy_check_mark: 大规模使用 transform [:link:](https://elasticsearch.bookhub.tech/transform/transform_scale.html)
+    - :heavy_check_mark: 检查点工作原理 [:link:](https://elasticsearch.bookhub.tech/transform/transform_checkpoints.html)
+    - :heavy_check_mark: API 快速参考 [:link:](https://elasticsearch.bookhub.tech/transform/transform_api_quickref.html)
+    - :heavy_check_mark: 教程：转换 eCommerce 示例数据 [:link:](https://elasticsearch.bookhub.tech/transform/transform_ecommerce_tutorial.html)
+    - :heavy_check_mark: 示例 [:link:](https://elasticsearch.bookhub.tech/transform/transform_examples.html)
+    - :heavy_check_mark: Painless 示例 [:link:](https://elasticsearch.bookhub.tech/transform/transform_painless_examples.html)
+    - :heavy_check_mark: 故障排查 [:link:](https://elasticsearch.bookhub.tech/transform/transform_troubleshooting.html)
+    - :heavy_check_mark: 限制 [:link:](https://elasticsearch.bookhub.tech/transform/transform_limitations.html)
+- :heavy_check_mark: 搭建高可用集群 [:link:](https://elasticsearch.bookhub.tech/high_availability/high_availability.html)
+  - :heavy_check_mark: 面向弹性设计 [:link:](https://elasticsearch.bookhub.tech/high_availability/resilience_design.html)
+    - :heavy_check_mark: 小集群的弹性 [:link:](https://elasticsearch.bookhub.tech/high_availability/resilience_small.html)
+    - :heavy_check_mark: 大集群的弹性 [:link:](https://elasticsearch.bookhub.tech/high_availability/resilience_large.html)
+  - ~~Back up a cluster~~（8.18 为删除占位页，备份与恢复内容见「Snapshot and restore」分组）
+    - ~~Back up the data~~
+    - ~~Back up the cluster configuration~~
+    - ~~Back up the security configuration~~
+    - ~~Restore the security configuration~~
+    - ~~Restore the data~~
+  - :heavy_check_mark: 跨集群复制 [:link:](https://elasticsearch.bookhub.tech/high_availability/ccr.html)
+    - :heavy_check_mark: 设置跨集群复制 [:link:](https://elasticsearch.bookhub.tech/high_availability/ccr_setup.html)
+    - :heavy_check_mark: 管理跨集群复制 [:link:](https://elasticsearch.bookhub.tech/high_availability/ccr_manage.html)
+    - :heavy_check_mark: 管理自动跟随模式 [:link:](https://elasticsearch.bookhub.tech/high_availability/ccr_auto_follow.html)
+    - :heavy_check_mark: 使用 CCR 升级集群 [:link:](https://elasticsearch.bookhub.tech/high_availability/ccr_upgrade.html)
+- :heavy_check_mark: 快照与恢复 [:link:](https://elasticsearch.bookhub.tech/snapshot/snapshot_restore.html)
+  - :heavy_check_mark: 注册快照仓库 [:link:](https://elasticsearch.bookhub.tech/snapshot/register_repository.html)
+  - :heavy_check_mark: 创建、监控与删除快照 [:link:](https://elasticsearch.bookhub.tech/snapshot/create_monitor_delete.html)
+  - ~~Create a snapshot / Monitor snapshot and restore / Delete a snapshot~~（8.18 已合并入「创建、监控与删除快照」）
+  - :heavy_check_mark: 恢复快照 [:link:](https://elasticsearch.bookhub.tech/snapshot/restore_snapshot.html)
+  - :heavy_check_mark: 快照生命周期管理（SLM）[:link:](https://elasticsearch.bookhub.tech/snapshot/slm.html)
+    - ~~Tutorial: Automate backups with SLM / Security and SLM / Snapshot retention~~（8.18 已合并入 SLM 与「创建、监控与删除快照」）
+  - :heavy_check_mark: 可搜索快照 [:link:](https://elasticsearch.bookhub.tech/snapshot/searchable_snapshots.html)
+- :heavy_check_mark: 保护集群安全 [:link:](https://elasticsearch.bookhub.tech/security/secure_cluster.html)
+  - :heavy_check_mark: 概览 [:link:](https://elasticsearch.bookhub.tech/security/secure_cluster.html)
+  - ~~Configuring security~~（8.18 为删除占位页，新集群默认启用安全，旧集群见 Minimal security setup）
+  - :heavy_check_mark: 用户认证 [:link:](https://elasticsearch.bookhub.tech/security/security_authentication.html)
+  - :heavy_check_mark: 配置 SAML 单点登录 [:link:](https://elasticsearch.bookhub.tech/security/security_saml.html)
+  - :heavy_check_mark: 使用 OpenID Connect 配置单点登录 [:link:](https://elasticsearch.bookhub.tech/security/security_oidc.html)
+  - :heavy_check_mark: 用户授权 [:link:](https://elasticsearch.bookhub.tech/security/security_authorization.html)
+  - :heavy_check_mark: 启用审计日志 [:link:](https://elasticsearch.bookhub.tech/security/security_auditing.html)
+  - ~~Encrypting communications~~（8.18 为删除占位页）
+  - :heavy_check_mark: 使用 IP 过滤限制连接 [:link:](https://elasticsearch.bookhub.tech/security/security_ip_filtering.html)
   - Cross cluster search, clients, and integrations
   - Tutorial: Getting started with security
   - Tutorial: Encrypting communications
   - Troubleshooting
   - Limitations
-- Watch for cluster and index events
-  - Getting started with Watcher
-  - How Watcher works
-  - Encrypting sensitive data in Watcher
-  - Inputs
-    - Simple input
-    - Search input
-    - HTTP input
-    - Chain input
-  - Triggers
-    - Schedule trigger
-  - Conditions
-    - Always condition
-    - Never condition
-    - Compare condition
-    - Array compare condition
-    - Script condition
-  - Actions
-    - Running an action for each element in an array
-    - Adding conditions to actions
-    - Email action
-    - Webhook action
-    - Index action
-    - Logging action
-    - Slack action
-    - PagerDuty action
-    - Jira action
+- :heavy_check_mark: Watcher（监控集群与索引事件）[:link:](https://elasticsearch.bookhub.tech/watcher/watcher.html)
+  - :heavy_check_mark: Watcher 入门 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_getting_started.html)
+  - :heavy_check_mark: Watcher 工作原理 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_how_works.html)
+  - :heavy_check_mark: 加密敏感数据 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_encrypting_data.html)
+  - :heavy_check_mark: 输入 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_inputs.html)
+    - :heavy_check_mark: Simple input [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_input_simple.html)
+    - :heavy_check_mark: Search input [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_input_search.html)
+    - :heavy_check_mark: HTTP input [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_input_http.html)
+    - :heavy_check_mark: Chain input [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_input_chain.html)
+  - :heavy_check_mark: 触发器 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_triggers.html)
+    - :heavy_check_mark: Schedule trigger [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_trigger_schedule.html)
+    - :heavy_check_mark: Throttling [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_throttling.html)
+    - :heavy_check_mark: Schedule types [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_schedule_types.html)
+  - :heavy_check_mark: 条件 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_conditions.html)
+    - :heavy_check_mark: Always condition [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_condition_always.html)
+    - :heavy_check_mark: Never condition [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_condition_never.html)
+    - :heavy_check_mark: Compare condition [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_condition_compare.html)
+    - :heavy_check_mark: Array compare condition [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_condition_array_compare.html)
+    - :heavy_check_mark: Script condition [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_condition_script.html)
+  - :heavy_check_mark: 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_actions.html)
+    - :heavy_check_mark: 对数组每个元素执行动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_foreach.html)
+    - :heavy_check_mark: 为动作添加条件 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_conditions.html)
+    - :heavy_check_mark: Email 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_email.html)
+    - :heavy_check_mark: Webhook 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_webhook.html)
+    - :heavy_check_mark: Index 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_index.html)
+    - :heavy_check_mark: Logging 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_logging.html)
+    - :heavy_check_mark: Slack 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_slack.html)
+    - :heavy_check_mark: PagerDuty 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_pagerduty.html)
+    - :heavy_check_mark: Jira 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_jira.html)
   - Transforms
     - Search payload transform
     - Script payload transform

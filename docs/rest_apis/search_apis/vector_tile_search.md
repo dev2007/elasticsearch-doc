@@ -267,7 +267,7 @@ API 以 UTF-8 编码的 JSON 形式返回错误。
   - [min](/aggregations/metrics_aggregations/min)
   - [percentile](/aggregations/metrics_aggregations/percentiles)
   - [percentile-rank](/aggregations/metrics_aggregations/percentile_ranks)
-  - [stats](/aggregations/metrics_aggregations/stat)
+  - [stats](/aggregations/metrics_aggregations/stats)
   - [sum](/aggregations/metrics_aggregations/sum)
   - [value count](/aggregations/metrics_aggregations/value_count)
 

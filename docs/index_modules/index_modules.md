@@ -175,7 +175,7 @@ NGramTokenizer 和 NGramTokenFilter 的 `min_gram` 与 `max_gram` 之间允许�
 - [查询字符串](/query_dsl/full_text_queries/query_string)
 - [简单查询字符串](/query_dsl/full_text_queries/simple_query_string)
 
-默认值为 `*`，匹配所有符合[词条级查询](/query_dsl/term_level_queries/term_level_queries)条件的字段（不包括元数据字段）。
+默认值为 `*`，匹配所有符合[词条级查询](/query_dsl/term_level_queries/)条件的字段（不包括元数据字段）。
 
 ### `index.routing.allocation.enable`
 
