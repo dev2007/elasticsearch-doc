@@ -1197,6 +1197,24 @@ const sidebars = {
             "watcher/watcher_action_jira",
           ],
         },
+        {
+          type: "category",
+          label: "Payload transforms",
+          link: { type: "doc", id: "watcher/watcher_transform" },
+          items: [
+            "watcher/watcher_transform_search",
+            "watcher/watcher_transform_script",
+            "watcher/watcher_transform_chain",
+          ],
+        },
+        "watcher/watcher_managing",
+        {
+          type: "category",
+          label: "示例监控",
+          link: { type: "doc", id: "watcher/watcher_example" },
+          items: ["watcher/watcher_example_cluster_status"],
+        },
+        "watcher/watcher_limitations",
       ],
     },
     {

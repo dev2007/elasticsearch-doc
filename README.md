@@ -336,7 +336,7 @@ npm run docs:dev
     - :heavy_check_mark: rank_feature 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/rank_feature.html)
     - :heavy_check_mark: rank_features 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/rank_features.html)
     - :heavy_check_mark: search_as_you_type 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/search_as_you_type.html)
-    - Semantic text
+    - :heavy_check_mark: Semantic text [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/semantic_text.html)
     - :heavy_check_mark: shape 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/shape.html)
     - :heavy_check_mark: sparse_vector 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/sparse_vector.html)
     - :heavy_check_mark: text 类型族 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/text.html)
@@ -906,17 +906,17 @@ npm run docs:dev
     - :heavy_check_mark: Slack 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_slack.html)
     - :heavy_check_mark: PagerDuty 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_pagerduty.html)
     - :heavy_check_mark: Jira 动作 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_action_jira.html)
-  - Transforms
-    - Search payload transform
-    - Script payload transform
-    - Chain payload transform
+  - :heavy_check_mark: Payload transforms [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform.html)
+    - :heavy_check_mark: Search payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_search.html)
+    - :heavy_check_mark: Script payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_script.html)
+    - :heavy_check_mark: Chain payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_chain.html)
   - Java API
-  - Managing watches
-  - Example watches
-    - Watching the status of an Elasticsearch cluster
+  - :heavy_check_mark: Managing watches [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_managing.html)
+  - :heavy_check_mark: Example watches [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_example.html)
+    - :heavy_check_mark: Watching the status of an Elasticsearch cluster [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_example_cluster_status.html)
     - Watching event data
   - Troubleshooting
-  - Limitations
+  - :heavy_check_mark: Limitations [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_limitations.html)
 - Command line tools
   - elasticsearch-certgen
   - elasticsearch-certutil
