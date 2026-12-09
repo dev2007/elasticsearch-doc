@@ -219,64 +219,15 @@ npm run docs:dev
     - :heavy_check_mark: 升级 Elasticsearch [:link:](https://elasticsearch.bookhub.tech/upgrade_elasticsearch/upgrade_elasticsearch.html)
     - :heavy_check_mark: 归档设置 [:link:](https://elasticsearch.bookhub.tech/upgrade_elasticsearch/archived_settings.html)
     - :heavy_check_mark: 读取旧版本 Elasticsearch 的索引 [:link:](https://elasticsearch.bookhub.tech/upgrade_elasticsearch/archive_indices.html)
-    - Node query cache settings
-    - Search settings
-    - Security settings
-    - Shard request cache settings
-    - Snapshot lifecycle management settings
-    - Transforms settings
-    - Transport
-    - Thread pools
-    - Watcher settings
-    - Advanced configuration settings
-  - Important Elasticsearch configuration
-  - Important System Configuration
-    - Configuring system settings
-    - Disable swapping
-    - File Descriptors
-    - Virtual memory
-    - Number of threads
-    - DNS cache settings
-    - JNA temporary directory not mounted with noexec
-    - TCP retransmission timeout
-  - Bootstrap Checks
-    - Heap size check
-    - File descriptor check
-    - Memory lock check
-    - Maximum number of threads check
-    - Max file size check
-    - Maximum size virtual memory check
-    - Maximum map count check
-    - Client JVM check
-    - Use serial collector check
-    - System call filter check
-    - OnError and OnOutOfMemoryError checks
-    - Early-access check
-    - G1GC check
-    - All permission check
-    - Discovery configuration check
-  - Bootstrap Checks for X-Pack
-  - Starting Elasticsearch
-  - Stopping Elasticsearch
-  - Discovery and cluster formation
-    - Discovery
-    - Quorum-based decision making
-    - Voting configurations
-    - Bootstrapping a cluster
-    - Publishing the cluster state
-    - Cluster fault detection
-  - Add and remove nodes in your cluster
-  - Full-cluster restart and rolling restart
-  - Remote clusters
-  - Set up X-Pack
-  - Configuring X-Pack Java Clients
-  - Plugins
-- Upgrade Elasticsearch
-  - Rolling upgrades
-  - Full cluster restart upgrade
-  - Reindex before upgrading
-    - Reindex in place
-    - Reindex from a remote cluster
+    - ~~Node query cache settings / Search settings / Security settings / Shard request cache settings / Snapshot lifecycle management settings / Transforms settings / Thread pools / Watcher settings / Advanced configuration settings~~（均为重复条目，已译为上方「配置 Elasticsearch」对应中文条目；Snapshot lifecycle management settings 已并入「快照和恢复设置」页）
+    - ~~Transport~~（8.18 为删除占位页，内容并入「网络」页）
+    - ~~Set up X-Pack~~（8.18 已移除，X-Pack 自 6.3 起内置于发行版中）
+    - ~~Configuring X-Pack Java Clients~~（8.18 已移除）
+- :heavy_check_mark: 升级 Elasticsearch [:link:](https://elasticsearch.bookhub.tech/upgrade_elasticsearch/upgrade_elasticsearch.html)
+  - :heavy_check_mark: 滚动升级 [:link:](https://elasticsearch.bookhub.tech/upgrade_elasticsearch/rolling_upgrade.html)
+  - ~~Full cluster restart upgrade~~（8.18 为删除占位页：升级到 8.x 须先升级到 7.17，完整内容见新版文档「部署与升级」）
+  - ~~Reindex before upgrading~~（8.18 为删除占位页；Reindex from a remote cluster 已并入 Reindex API 页）
+  - ~~Reindex in place~~（8.18 已移除）
 - :heavy_check_mark: 索引模块 [:link:](https://elasticsearch.bookhub.tech/index_modules/)
   - :heavy_check_mark: 分析 [:link:](https://elasticsearch.bookhub.tech/index_modules/analysis.html)
   - :heavy_check_mark: 索引分片分配 [:link:](https://elasticsearch.bookhub.tech/index_modules/index_shard_allocation/)
