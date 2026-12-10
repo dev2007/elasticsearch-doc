@@ -877,25 +877,34 @@ npm run docs:dev
     - Watching event data
   - Troubleshooting
   - :heavy_check_mark: Limitations [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_limitations.html)
-- Command line tools
-  - elasticsearch-certgen
-  - elasticsearch-certutil
-  - elasticsearch-croneval
-  - elasticsearch-keystore
-  - elasticsearch-migrate
-  - elasticsearch-node
-  - elasticsearch-saml-metadata
-  - elasticsearch-setup-passwords
-  - elasticsearch-shard
-  - elasticsearch-syskeygen
-  - elasticsearch-users
-- How To
-  - General recommendations
-  - Recipes
-  - Tune for indexing speed
-  - Tune for search speed
-  - Tune for disk usage
-  - Size your shards
+- :heavy_check_mark: 命令行工具 [:link:](https://elasticsearch.bookhub.tech/command_line_tools/commands.html)
+  - :heavy_check_mark: elasticsearch-certgen [:link:](https://elasticsearch.bookhub.tech/command_line_tools/certgen.html)（6.1 已弃用，由 certutil 取代）
+  - :heavy_check_mark: elasticsearch-certutil [:link:](https://elasticsearch.bookhub.tech/command_line_tools/certutil.html)
+  - :heavy_check_mark: elasticsearch-create-enrollment-token [:link:](https://elasticsearch.bookhub.tech/command_line_tools/create_enrollment_token.html)（8.18 新增）
+  - :heavy_check_mark: elasticsearch-croneval [:link:](https://elasticsearch.bookhub.tech/command_line_tools/elasticsearch_croneval.html)
+  - :heavy_check_mark: elasticsearch-keystore [:link:](https://elasticsearch.bookhub.tech/command_line_tools/elasticsearch_keystore.html)
+  - ~~elasticsearch-migrate~~（8.18 已移除）
+  - :heavy_check_mark: elasticsearch-node [:link:](https://elasticsearch.bookhub.tech/command_line_tools/node_tool.html)
+  - :heavy_check_mark: elasticsearch-reconfigure-node [:link:](https://elasticsearch.bookhub.tech/command_line_tools/reconfigure_node.html)（8.18 新增）
+  - :heavy_check_mark: elasticsearch-reset-password [:link:](https://elasticsearch.bookhub.tech/command_line_tools/reset_password.html)（8.18 新增）
+  - :heavy_check_mark: elasticsearch-saml-metadata [:link:](https://elasticsearch.bookhub.tech/command_line_tools/saml_metadata.html)
+  - :heavy_check_mark: elasticsearch-service-tokens [:link:](https://elasticsearch.bookhub.tech/command_line_tools/service_tokens_command.html)（8.18 新增）
+  - :heavy_check_mark: elasticsearch-setup-passwords [:link:](https://elasticsearch.bookhub.tech/command_line_tools/setup_passwords.html)（8.0 已弃用）
+  - :heavy_check_mark: elasticsearch-shard [:link:](https://elasticsearch.bookhub.tech/command_line_tools/shard_tool.html)
+  - :heavy_check_mark: elasticsearch-syskeygen [:link:](https://elasticsearch.bookhub.tech/command_line_tools/syskeygen.html)
+  - :heavy_check_mark: elasticsearch-users [:link:](https://elasticsearch.bookhub.tech/command_line_tools/users_command.html)
+- :heavy_check_mark: 优化（How To / Optimizations）[:link:](https://elasticsearch.bookhub.tech/optimizations/how_to.html)
+  - :heavy_check_mark: 通用建议 [:link:](https://elasticsearch.bookhub.tech/optimizations/general_recommendations.html)
+  - :heavy_check_mark: 搜索相关性优化 [:link:](https://elasticsearch.bookhub.tech/optimizations/recipes.html)
+    - :heavy_check_mark: 混合精确搜索与词干提取 [:link:](https://elasticsearch.bookhub.tech/optimizations/mixing_exact_search_with_stemming.html)
+    - :heavy_check_mark: 获得一致的评分 [:link:](https://elasticsearch.bookhub.tech/optimizations/consistent_scoring.html)
+    - :heavy_check_mark: 将静态相关性信号纳入评分 [:link:](https://elasticsearch.bookhub.tech/optimizations/static_scoring_signals.html)
+  - :heavy_check_mark: 索引速度调优 [:link:](https://elasticsearch.bookhub.tech/optimizations/tune_for_indexing_speed.html)
+  - :heavy_check_mark: 搜索速度调优 [:link:](https://elasticsearch.bookhub.tech/optimizations/tune_for_search_speed.html)
+  - :heavy_check_mark: 近似 kNN 搜索调优 [:link:](https://elasticsearch.bookhub.tech/optimizations/tune_knn_search.html)
+  - :heavy_check_mark: 磁盘使用量调优 [:link:](https://elasticsearch.bookhub.tech/optimizations/tune_for_disk_usage.html)
+  - :heavy_check_mark: 为分片选择合适大小 [:link:](https://elasticsearch.bookhub.tech/optimizations/size_shards.html)
+  - :heavy_check_mark: 将 Elasticsearch 用于时间序列数据 [:link:](https://elasticsearch.bookhub.tech/optimizations/tsds.html)
 - Glossary of terms
 - :heavy_check_mark: REST API [:link:](https://elasticsearch.bookhub.tech/rest_apis/)
   - :heavy_check_mark: API 约定 [:link:](https://elasticsearch.bookhub.tech/rest_apis/api_convention/)
