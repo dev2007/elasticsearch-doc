@@ -832,11 +832,11 @@ npm run docs:dev
   - :heavy_check_mark: 启用审计日志 [:link:](https://elasticsearch.bookhub.tech/security/security_auditing.html)
   - ~~Encrypting communications~~（8.18 为删除占位页）
   - :heavy_check_mark: 使用 IP 过滤限制连接 [:link:](https://elasticsearch.bookhub.tech/security/security_ip_filtering.html)
-  - Cross cluster search, clients, and integrations
-  - Tutorial: Getting started with security
-  - Tutorial: Encrypting communications
-  - Troubleshooting
-  - Limitations
+  - ~~Cross cluster search, clients, and integrations~~（8.18 已移除）
+  - ~~Tutorial: Getting started with security~~（8.18 已移除）
+  - ~~Tutorial: Encrypting communications~~（8.18 为删除占位页）
+  - :heavy_check_mark: 故障排查 [:link:](https://elasticsearch.bookhub.tech/security/security_troubleshooting.html)
+  - :heavy_check_mark: 限制 [:link:](https://elasticsearch.bookhub.tech/security/security_limitations.html)
 - :heavy_check_mark: Watcher（监控集群与索引事件）[:link:](https://elasticsearch.bookhub.tech/watcher/watcher.html)
   - :heavy_check_mark: Watcher 入门 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_getting_started.html)
   - :heavy_check_mark: Watcher 工作原理 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_how_works.html)
@@ -870,12 +870,12 @@ npm run docs:dev
     - :heavy_check_mark: Search payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_search.html)
     - :heavy_check_mark: Script payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_script.html)
     - :heavy_check_mark: Chain payload transform [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_transform_chain.html)
-  - Java API
+  - ~~Java API~~（8.18 已移除）
   - :heavy_check_mark: Managing watches [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_managing.html)
   - :heavy_check_mark: Example watches [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_example.html)
     - :heavy_check_mark: Watching the status of an Elasticsearch cluster [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_example_cluster_status.html)
-    - Watching event data
-  - Troubleshooting
+    - ~~Watching event data~~（8.18 已移除）
+  - :heavy_check_mark: 故障排查 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_troubleshooting.html)
   - :heavy_check_mark: Limitations [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_limitations.html)
 - :heavy_check_mark: 命令行工具 [:link:](https://elasticsearch.bookhub.tech/command_line_tools/commands.html)
   - :heavy_check_mark: elasticsearch-certgen [:link:](https://elasticsearch.bookhub.tech/command_line_tools/certgen.html)（6.1 已弃用，由 certutil 取代）
@@ -905,7 +905,7 @@ npm run docs:dev
   - :heavy_check_mark: 磁盘使用量调优 [:link:](https://elasticsearch.bookhub.tech/optimizations/tune_for_disk_usage.html)
   - :heavy_check_mark: 为分片选择合适大小 [:link:](https://elasticsearch.bookhub.tech/optimizations/size_shards.html)
   - :heavy_check_mark: 将 Elasticsearch 用于时间序列数据 [:link:](https://elasticsearch.bookhub.tech/optimizations/tsds.html)
-- Glossary of terms
+- ~~Glossary of terms~~（8.18 为删除占位页，术语表见新版文档 Glossary）
 - :heavy_check_mark: REST API [:link:](https://elasticsearch.bookhub.tech/rest_apis/)
   - :heavy_check_mark: API 约定 [:link:](https://elasticsearch.bookhub.tech/rest_apis/api_convention/)
     - :heavy_check_mark: 多目标语法 [:link:](https://elasticsearch.bookhub.tech/rest_apis/api_convention/multi_target_syntax.html)
@@ -1081,15 +1081,15 @@ npm run docs:dev
     - :heavy_check_mark: 创建或更新索引别名 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/create_or_update_index_alias.html)
     - :heavy_check_mark: 创建或更新组件模板 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/create_or_update_component_template.html)
     - :heavy_check_mark: 创建或更新索引模板 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/create_or_update_index_template.html)
-    - Create or update index template (legacy)
+    - ~~Create or update index template (legacy)~~（legacy 模板 API 已在 8.0 移除）
     - :heavy_check_mark: 删除组件模板 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/delete_component_template.html)
     - :heavy_check_mark: 删除悬空索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/delete_dangling_index.html)
     - :heavy_check_mark: 删除索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/delete_index.html)
     - :heavy_check_mark: 删除索引别名 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/delete_index_alias.html)
     - :heavy_check_mark: 删除索引模板 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/delete_index_template.html)
-    - Delete index template (legacy)
+    - ~~Delete index template (legacy)~~（legacy 模板 API 已在 8.0 移除）
     - :heavy_check_mark: 索引存在 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_exists.html)
-    - Field usage stats
+    - :heavy_check_mark: 字段使用统计 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/field_usage_stats.html)（技术预览）
     - :heavy_check_mark: 冲刷 [:link:](https://elasticsearch.bookhub.tech//rest_apis/index_apis/flush.html)
     - :heavy_check_mark: 强制合并 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/force_merge.html)
     - :heavy_check_mark: 冻结索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/freeze_index.html)
@@ -1102,12 +1102,12 @@ npm run docs:dev
     - Get index template (legacy)
     - :heavy_check_mark: 获取映射 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/get_mapping.html)
     - :heavy_check_mark: 导入悬空索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/import_dangling_index.html)
-    - Index alias exists
+    - :heavy_check_mark: 别名存在 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_alias_exists.html)
     - :heavy_check_mark: 索引恢复 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_recovery.html)
     - :heavy_check_mark: 索引段 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_segments.html)
     - :heavy_check_mark: 索引分片存储 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_shard_stores.html)
     - :heavy_check_mark: 索引统计 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_stats.html)
-    - Index template exists (legacy)
+    - ~~Index template exists (legacy)~~（legacy 模板 API 已在 8.0 移除）
     - :heavy_check_mark: 列出悬空索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/list_dangling_indices.html)
     - :heavy_check_mark: 开启索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/open_index.html)
     - heavy_check_mark: 刷新 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/refresh.html)
@@ -1187,18 +1187,17 @@ npm run docs:dev
     - :heavy_check_mark: 删除模型快照 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/delete_snapshot)
     - :heavy_check_mark: 删除过期数据 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/delete_expired_data)
     - :heavy_check_mark: 估算模型内存 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/estimate_model_memory)
-    - Find file structure
+    - ~~Find file structure~~（8.18 已移除，功能并入文本结构 API）
     - :heavy_check_mark: 刷新作业 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/flush_job)
     - :heavy_check_mark: 创建预测 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/forecast)
     - :heavy_check_mark: 获取桶 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_bucket)
     - :heavy_check_mark: 获取日历 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_calendar)
     - :heavy_check_mark: 获取类别 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_category)
     - :heavy_check_mark: 获取数据源 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_datafeed)
-    - Get datafeed statistics
+    - :heavy_check_mark: 获取数据源统计 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_apis/get_datafeed_stats)
     - :heavy_check_mark: 获取影响因素 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_influencer)
     - :heavy_check_mark: 获取异常检测作业 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_job)
     - :heavy_check_mark: 获取异常检测作业统计 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_job_stats)
-    - Get machine learning info
     - :heavy_check_mark: 获取模型快照 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_snapshot)
     - :heavy_check_mark: 获取模型快照升级统计 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_snapshot_upgrade_stats)
     - :heavy_check_mark: 获取总体桶 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/get_overall_buckets)
@@ -1210,7 +1209,7 @@ npm run docs:dev
     - :heavy_check_mark: 预览数据源 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/preview_datafeed)
     - :heavy_check_mark: 重置异常检测作业 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/reset_job)
     - :heavy_check_mark: 回滚模型快照 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/revert_snapshot)
-    - Set upgrade mode
+    - :heavy_check_mark: 设置升级模式 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_apis/set_upgrade_mode)
     - :heavy_check_mark: 启动数据源 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/start_datafeed)
     - :heavy_check_mark: 停止数据源 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/stop_datafeed)
     - :heavy_check_mark: 更新数据源 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/ml_ad_apis/update_datafeed)
@@ -1290,7 +1289,7 @@ npm run docs:dev
     - :heavy_check_mark: 搜索分片 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/search_shards.html)
     - :heavy_check_mark: 建议器 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/suggesters.html)
     - :heavy_check_mark: 多重搜索 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/multi_search.html)
-    - Count
+    - :heavy_check_mark: Count API [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/count.html)
     - :heavy_check_mark: 验证 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/validate.html)
     - :heavy_check_mark: 词语枚举 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/terms_enum.html)
     - :heavy_check_mark: 搜索 [:link:](https://elasticsearch.bookhub.tech/rest_apis/search_apis/search.html)
@@ -1316,7 +1315,7 @@ npm run docs:dev
     - :heavy_check_mark: 创建或更新存储脚本 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/script_apis/put_stored_script)
     - :heavy_check_mark: 获取存储脚本 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/script_apis/get_stored_script)
     - :heavy_check_mark: 删除存储脚本 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/script_apis/delete_stored_script)
-    - Painless execute API
+    - :heavy_check_mark: Painless execute API（Painless 执行 API）[:link:](https://elasticsearch.bookhub.tech/rest_apis/script_apis/painless_execute.html)（技术预览）
   - :heavy_check_mark: 安全 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/security_apis)
     - :heavy_check_mark: 验证 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/authenticate)
     - :heavy_check_mark: 更改密码 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/change_password)
@@ -1360,7 +1359,6 @@ npm run docs:dev
     - :heavy_check_mark: 更新安全设置 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/update_security_index_settings)
     - :heavy_check_mark: 批量更新 REST API 密钥 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/bulk_update_api_keys)
     - :heavy_check_mark: 是否具有权限 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/has_privileges)
-    - Has privileges
     - :heavy_check_mark: 使 REST API 密钥失效 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/invalidate_api_key)
     - :heavy_check_mark: 使令牌失效 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/invalidate_token)
     - :heavy_check_mark: OpenID Connect 准备验证请求 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/security_apis/oidc_prepare_authentication)
@@ -1417,7 +1415,7 @@ npm run docs:dev
     - :heavy_check_mark: 删除异步 SQL 搜索 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/sql_apis/delete_async_sql_search)
     - :heavy_check_mark: SQL 转换 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/sql_apis/sql_translate)
   - :heavy_check_mark: 同义词 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/synonyms_apis)
-    - 创建或更新同义词集 API
+    - :heavy_check_mark: 创建或更新同义词集 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/put_synonyms_set)
     - :heavy_check_mark: 获取同义词集 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/get_synonyms_set)
     - :heavy_check_mark: 列出同义词集 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/get_synonyms_sets)
     - :heavy_check_mark: 删除同义词集 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/delete_synonyms_set)
@@ -1425,7 +1423,7 @@ npm run docs:dev
     - :heavy_check_mark: 获取同义词规则 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/get_synonym_rule)
     - :heavy_check_mark: 删除同义词规则 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/synonyms_apis/delete_synonym_rule)
   - :heavy_check_mark: 文本结构 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/text_structure_apis/text_structure_apis)
-    - 获取字段结构 API
+    - :heavy_check_mark: 获取字段结构 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/text_structure_apis/find_field_structure)
     - :heavy_check_mark: 获取消息结构 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/text_structure_apis/find_message_structure)
     - :heavy_check_mark: 获取文本结构 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/text_structure_apis/find_text_structure)
     - :heavy_check_mark: 测试 Grok 模式 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/text_structure_apis/test_grok_pattern)
@@ -1458,5 +1456,5 @@ npm run docs:dev
     - :heavy_check_mark: 启动 watch 服务 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/watcher_apis/watcher_start)
   - :heavy_check_mark: 定义 [:link:](https://elasticsearch.bookhub.tech/rest_apis/api_definitions)
     - :heavy_check_mark: 角色映射资源 [:link:](https://elasticsearch.bookhub.tech/rest_apis/role_mapping_resources)
-  - Migration guide
-  - Dependencies and versions
+  - ~~Migration guide~~（8.18 已移除）
+  - ~~Dependencies and versions~~（8.18 已移除）
