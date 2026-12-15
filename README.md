@@ -836,6 +836,18 @@ npm run docs:dev
   - ~~Tutorial: Getting started with security~~（8.18 已移除）
   - ~~Tutorial: Encrypting communications~~（8.18 为删除占位页）
   - :heavy_check_mark: 故障排查 [:link:](https://elasticsearch.bookhub.tech/security/security_troubleshooting.html)
+    - :heavy_check_mark: 某些设置未通过 nodes settings API 返回 [:link:](https://elasticsearch.bookhub.tech/security/security_trb_settings.html)
+    - :heavy_check_mark: 授权异常 [:link:](https://elasticsearch.bookhub.tech/security/security_trb_roles.html)
+    - :heavy_check_mark: Users 命令因多余参数而失败 [:link:](https://elasticsearch.bookhub.tech/security/security_trb_extraargs.html)
+    - :heavy_check_mark: 用户频繁被 Active Directory 锁定 [:link:](https://elasticsearch.bookhub.tech/security/security_trouble_shoot_active_directory.html)
+    - :heavy_check_mark: Mac 上 curl 的证书验证失败 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_maccurl.html)
+    - :heavy_check_mark: SSLHandshakeException 导致连接失败 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_sslhandshake.html)
+    - :heavy_check_mark: 常见 SSL/TLS 异常 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_ssl.html)
+    - :heavy_check_mark: 常见 Kerberos 异常 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_kerberos.html)
+    - :heavy_check_mark: 常见 SAML 问题 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_saml.html)
+    - :heavy_check_mark: Kibana 内部服务器错误 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_internalserver.html)
+    - :heavy_check_mark: Setup-passwords 命令因连接失败而报错 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_setup.html)
+    - :heavy_check_mark: 因配置文件位置变更导致的故障 [:link:](https://elasticsearch.bookhub.tech/security/trb_security_path.html)
   - :heavy_check_mark: 限制 [:link:](https://elasticsearch.bookhub.tech/security/security_limitations.html)
 - :heavy_check_mark: Watcher（监控集群与索引事件）[:link:](https://elasticsearch.bookhub.tech/watcher/watcher.html)
   - :heavy_check_mark: Watcher 入门 [:link:](https://elasticsearch.bookhub.tech/watcher/watcher_getting_started.html)
