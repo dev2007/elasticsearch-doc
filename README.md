@@ -280,7 +280,7 @@ npm run docs:dev
     - :heavy_check_mark: nested 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/nested.html)
     - :heavy_check_mark: numeric 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/numeric.html)
     - :heavy_check_mark: object 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/object.html)
-    - Passthrough object
+    - :heavy_check_mark: passthrough 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/passthrough.html)（技术预览）
     - :heavy_check_mark: percolator 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/percolator.html)
     - :heavy_check_mark: point 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/point.html)
     - :heavy_check_mark: range 字段类型 [:link:](https://elasticsearch.bookhub.tech/mapping/field_data_types/range.html)
@@ -303,11 +303,11 @@ npm run docs:dev
     - :heavy_check_mark: _meta 字段 [:link:](https://elasticsearch.bookhub.tech/mapping/metadata_fields/meta.html)
     - :heavy_check_mark: _routing 字段 [:link:](https://elasticsearch.bookhub.tech/mapping/metadata_fields/routing.html)
     - :heavy_check_mark: _source 字段 [:link:](https://elasticsearch.bookhub.tech/mapping/metadata_fields/source.html)
-    - `_type` field
+    - ~~`_type` field~~（8.18 已移除：mapping types 在 8.0 移除，`_type` 元数据字段页不存在）
     - :heavy_check_mark: _tier 字段 [:link:](https://elasticsearch.bookhub.tech/mapping/metadata_fields/tier.html)
   - :heavy_check_mark: 映射参数 [:link:](https://elasticsearch.bookhub.tech/mapping/mapping_parameters.html)
     - :heavy_check_mark: analyzer [:link:](https://elasticsearch.bookhub.tech/mapping/mapping_parameters/analyzer.html)
-    - `boost`
+    - ~~`boost`~~（8.0 已移除：字段级 boost 映射参数自 7.0 弃用并在 8.0 移除，改用字段 `rank_feature` 类型或查询期 boost）
     - :heavy_check_mark: coerce [:link:](https://elasticsearch.bookhub.tech/mapping/mapping_parameters/coerce.html)
     - :heavy_check_mark: copy_to [:link:](https://elasticsearch.bookhub.tech/mapping/mapping_parameters/copy_to.html)
     - :heavy_check_mark: doc_values [:link:](https://elasticsearch.bookhub.tech/mapping/mapping_parameters/doc_values.html)
@@ -446,7 +446,7 @@ npm run docs:dev
     - :heavy_check_mark: 富化策略定义 [:link:](https://elasticsearch.bookhub.tech/rest_apis/enrich_apis/put_enrich_policy.html)
     - :heavy_check_mark: 示例：基于地理位置丰富你的数据 [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/example_enrich_data_geolocation.html)
     - :heavy_check_mark: 示例：基于精确值丰富你的数据 [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/example_enrich_data_exact_values.html)
-  - Processors
+  - :heavy_check_mark: 处理器 [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/processors.html)（正文取自 8.17 版补全）
     - :heavy_check_mark: Append [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/processors/append.html)
     - :heavy_check_mark: Bytes [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/processors/bytes.html)
     - :heavy_check_mark: Circle [:link:](https://elasticsearch.bookhub.tech/ingest_pipelines/processors/circle.html)
@@ -496,13 +496,13 @@ npm run docs:dev
   - :heavy_check_mark: 排序搜索结果 [:link:](https://elasticsearch.bookhub.tech/search_your_data/sort_search_results.html)
 - :heavy_check_mark: 查询 DSL [:link:](https://elasticsearch.bookhub.tech/query_dsl/query_dsl.html)
   - :heavy_check_mark: 查询上下文与过滤上下文 [:link:](https://elasticsearch.bookhub.tech/query_dsl/query_and_filter_context.html)
-  - Compound queries
+  - :heavy_check_mark: 复合查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/compound_queries.html)
     - :heavy_check_mark: Boolean 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/boolean.html)
     - :heavy_check_mark: Boosting 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/boosting.html)
     - :heavy_check_mark: Constant score 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/constant_score.html)
     - :heavy_check_mark: Disjunction max 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/dis_max.html)
     - :heavy_check_mark: Function score 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/compound_queries/function_score.html)
-  - Full text queries
+  - :heavy_check_mark: 全文查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/full_text_queries.html)
     - :heavy_check_mark: Intervals 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/intervals.html)
     - :heavy_check_mark: Match 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/match.html)
     - :heavy_check_mark: Match boolean prefix 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/full_text_queries/match_bool_prefix.html)
@@ -546,7 +546,7 @@ npm run docs:dev
     - :heavy_check_mark: Pinned 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/pinned.html)
     - :heavy_check_mark: Semantic 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/semantic.html)
     - :heavy_check_mark: Sparse vector 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/specialized_queries/sparse_vector.html)
-  - Term-level queries
+  - :heavy_check_mark: 词条级查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/term_level_queries.html)
     - :heavy_check_mark: Exists 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/exists.html)
     - :heavy_check_mark: Fuzzy 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/fuzzy.html)
     - :heavy_check_mark: IDs 查询 [:link:](https://elasticsearch.bookhub.tech/query_dsl/term_level_queries/ids.html)
@@ -756,7 +756,7 @@ npm run docs:dev
   - :heavy_check_mark: 使用脚本引擎编写高级脚本 [:link:](https://elasticsearch.bookhub.tech/scripting/scripting_engine.html)
 - :heavy_check_mark: 数据管理 [:link:](https://elasticsearch.bookhub.tech/data_management/data_tiers.html)
   - :heavy_check_mark: 数据层 [:link:](https://elasticsearch.bookhub.tech/data_management/data_tiers.html)
-  - Index management
+  - ~~Index management~~（官方文档无对应落地页，子页均已翻译）
 - :heavy_check_mark: ILM：管理索引生命周期 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm.html)
   - :heavy_check_mark: ILM 概览 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_overview.html)
   - :heavy_check_mark: ILM 概念 [:link:](https://elasticsearch.bookhub.tech/data_management/ilm_concepts.html)
@@ -965,7 +965,7 @@ npm run docs:dev
     - :heavy_check_mark: 删除分析集合 [:link:](https://elasticsearch.bookhub.tech/rest_apis/behavioral_analytics_apis/delete_analytics_collection)
     - :heavy_check_mark: 列出分析集合 [:link:](https://elasticsearch.bookhub.tech/rest_apis/behavioral_analytics_apis/list_analytics_collections)
     - :heavy_check_mark: 将事件发布到分析集合 [:link:](https://elasticsearch.bookhub.tech/rest_apis/behavioral_analytics_apis/post_analytics_collection_event)
-  - Compact and aligned text (CAT) APIs
+  - :heavy_check_mark: 紧凑和对齐文本（CAT）API [:link:](https://elasticsearch.bookhub.tech/rest_apis/compact_and_aligned_text_apis/compact_and_aligned_text_apis.html)
     - :heavy_check_mark: cat 别名 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/compact_and_aligned_text_apis/cat_alias)
     - :heavy_check_mark: cat 分配 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/compact_and_aligned_text_apis/cat_allocation)
     - :heavy_check_mark: cat 异常检测器 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/compact_and_aligned_text_apis/cat_anomaly_detectors)
@@ -1141,7 +1141,7 @@ npm run docs:dev
     - :heavy_check_mark: 获取索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/get_index.html)
     - :heavy_check_mark: 获取索引设置 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/get_index_settings.html)
     - :heavy_check_mark: 获取索引模板 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/get_index_template.html)
-    - Get index template (legacy)
+    - ~~Get index template (legacy)~~（legacy 模板 API 已在 8.0 移除）
     - :heavy_check_mark: 获取映射 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/get_mapping.html)
     - :heavy_check_mark: 导入悬空索引 [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/import_dangling_index.html)
     - :heavy_check_mark: 别名存在 API [:link:](https://elasticsearch.bookhub.tech/rest_apis/index_apis/index_alias_exists.html)

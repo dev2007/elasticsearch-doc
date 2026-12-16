@@ -551,8 +551,9 @@ const sidebars = {
         {
           type: "category",
           label: "处理器参考",
+          link: { type: "doc", id: "ingest_pipelines/processors" },
           items: [
-            "ingest_pipelines/processors/append",
+              "ingest_pipelines/processors/append",
             "ingest_pipelines/processors/bytes",
             "ingest_pipelines/processors/circle",
             "ingest_pipelines/processors/convert",
@@ -619,8 +620,9 @@ const sidebars = {
         {
           type: "category",
           label: "复合查询",
+          link: { type: "doc", id: "query_dsl/compound_queries/compound_queries" },
           items: [
-            "query_dsl/compound_queries/boolean",
+              "query_dsl/compound_queries/boolean",
             "query_dsl/compound_queries/boosting",
             "query_dsl/compound_queries/constant_score",
             "query_dsl/compound_queries/dis_max",
