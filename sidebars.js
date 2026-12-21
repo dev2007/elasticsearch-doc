@@ -908,6 +908,40 @@ const sidebars = {
     },
     {
       type: "category",
+      label: "ES|QL",
+      link: { type: "doc", id: "esql/esql" },
+      items: [
+        "esql/getting_started",
+        {
+          type: "category",
+          label: "ES|QL 参考",
+          link: { type: "doc", id: "esql/esql_language" },
+          items: [
+            "esql/syntax",
+            "esql/commands",
+            "esql/functions_operators",
+            "esql/time_spans",
+            "esql/implicit_casting",
+            "esql/metadata_fields",
+            "esql/multivalued_fields",
+            "esql/enrich_data",
+            "esql/dissect_grok",
+          ],
+        },
+        {
+          type: "category",
+          label: "使用 ES|QL",
+          link: { type: "doc", id: "esql/using" },
+          items: [
+            "quickstart/esql_for_search",
+            "esql/limitations",
+            "esql/examples",
+          ],
+        },
+      ],
+    },
+    {
+      type: "category",
       label: "SQL access",
       link: { type: "doc", id: "sql_access/sql" },
       items: [
